@@ -8,14 +8,7 @@ This repository contains my Operating Systems Open Ended Lab work. The project f
 
 It includes file and directory management, text processing, user administration, file permissions, CPU scheduling algorithms, disk management, and process monitoring.
 
-Student Information
-Detail	Information
-Student Name	Muhammad Ateeb ur Rehman
-Registration No.	242201043
-Class	BSCS-5A
-Subject	Operating Systems Lab
-Submitted To	Sir Uzair Janjua
-Lab Tasks
+
 Task 01 – Project Workspace
 Linux directory navigation using pwd and ls.
 Creating directories and subdirectories.
